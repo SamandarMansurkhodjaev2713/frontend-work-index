@@ -10,6 +10,20 @@ Live websites and interfaces — every one opens in the browser.
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/darcha/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/darcha.jpg?v=2" alt="Darcha" width="100%"></a>
+<small>Сайт кафе Darcha в пространстве ICHKARI, три языка<br>Cafe website in the ICHKARI space, three languages<br><a href="https://samandarmansurkhodjaev2713.github.io/darcha/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/darcha">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/ground-zero-teams/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/groundzero.jpg?v=2" alt="GroundZero" width="100%"></a>
+<small>Аренда офисов для команд с заявками в Telegram<br>Team office rental with Telegram leads<br><a href="https://samandarmansurkhodjaev2713.github.io/ground-zero-teams/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/ground-zero-teams">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/byro.jpg?v=2" alt="BYRO" width="100%"></a>
+<small>Портфолио студии событий и сценографии<br>Events and scenography studio portfolio<br><a href="https://samandarmansurkhodjaev2713.github.io/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/SamandarMansurkhodjaev2713.github.io">Code</a></small>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/button-agency/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/covers/button-agency.jpg?v=2" alt="Button Agency" width="100%"></a>
 <small>Сайт маркетингового агентства<br>Marketing agency website<br><a href="https://samandarmansurkhodjaev2713.github.io/button-agency/">Live</a></small>
 </td>
