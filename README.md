@@ -42,6 +42,11 @@ Websites and interfaces I designed and built. Click a poster to open one.
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/izzatullo/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/izzatullo.jpg?v=2" alt="Izzatullo Kamoli" width="100%"></a>
+<p><b>Izzatullo Kamoli</b><br>B2B-сайт поставщика угля на трёх языках.<br><br>A B2B website of a coal supplier in three languages.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/izzatullo/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/izatulo-bel-alma.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/izzatullo">Код</a></p>
+</td>
+<td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/helion/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/helion.jpg?v=1" alt="Helion" width="100%"></a>
 <p><b>Helion</b><br>Кинематографичный концепт о космическом туризме.<br><br>A cinematic concept about space tourism.</p>
 <p><a href="https://samandarmansurkhodjaev2713.github.io/helion/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/helion.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/helion">Код</a></p>
@@ -51,13 +56,13 @@ Websites and interfaces I designed and built. Click a poster to open one.
 <p><b>Stones</b><br>Путешествие вглубь геологического времени.<br><br>A journey down through geological time.</p>
 <p><a href="https://samandarmansurkhodjaev2713.github.io/stones/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/stones.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/stones">Код</a></p>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/3d-landing/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/shackleton.jpg?v=1" alt="Shackleton" width="100%"></a>
 <p><b>Shackleton</b><br>3D-лендинг на Three.js, сцена движется вместе с прокруткой.<br><br>A Three.js 3D landing page: the scene moves as you scroll.</p>
 <p><a href="https://samandarmansurkhodjaev2713.github.io/3d-landing/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/3d-landing.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/3d-landing">Код</a></p>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/gorilla.jpg?v=1" alt="Gorilla Five Signals" width="100%"></a>
 <p><b>Gorilla Five Signals</b><br>Независимый концепт для энергетика, не заказ бренда.<br><br>An independent energy drink concept, not commissioned by the brand.</p>
@@ -68,13 +73,13 @@ Websites and interfaces I designed and built. Click a poster to open one.
 <p><b>Echelon Desktop</b><br>Презентация программы для бизнеса на трёх языках.<br><br>A presentation of business software in three languages.</p>
 <p><a href="https://samandarmansurkhodjaev2713.github.io/echelon-site-main/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/echelon-desktop.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/echelon-site-main">Код</a></p>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/vamos.jpg?v=1" alt="¡Vamos! Spanish" width="100%"></a>
 <p><b>¡Vamos! Spanish</b><br>Испанский для начинающих: диалоги, озвучка и практика.<br><br>Spanish for beginners: dialogues, audio and practice.</p>
 <p><a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/vamos-spanish">Код</a></p>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/academic-english/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/english.jpg?v=1" alt="Academic English" width="100%"></a>
 <p><b>Academic English</b><br>Курс английского на 30 дней, работает без интернета.<br><br>A 30-day English course that works offline.</p>
@@ -85,6 +90,8 @@ Websites and interfaces I designed and built. Click a poster to open one.
 <p><b>ITPU AI Quiz</b><br>Интерактивный тест на знание AI для университета ITPU.<br><br>An interactive AI knowledge quiz for ITPU university.</p>
 <p><a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/itpu-ai-quiz">Код</a></p>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/portfolio.jpg?v=1" alt="Samandar Portfolio" width="100%"></a>
 <p><b>Samandar Portfolio</b><br>Мой личный сайт на трёх языках.<br><br>My personal site in three languages.</p>
