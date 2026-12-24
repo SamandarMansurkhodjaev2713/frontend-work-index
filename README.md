@@ -8,6 +8,57 @@ Websites and interfaces I designed and built. Click a poster to open one.
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/slide-night/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/slide-night.jpg?v=1" alt="Slide Night" width="100%"></a>
+<p><b>Slide Night</b><br>Вечер у старого проектора: слайды щёлкают, свет от снимка заливает комнату, а в кадр можно поставить своё фото.<br><br>An evening by an old projector: slides click over, each picture lights the room, and you can put in a photo of your own.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/slide-night/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/slide-night.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/slide-night">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/post-no-bills/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/post-no-bills.jpg?v=1" alt="Post No Bills" width="100%"></a>
+<p><b>Post No Bills</b><br>Стена с афишами фестиваля. Потяните за край, и бумага рвётся за рукой, а под ней прошлые годы.<br><br>A wall of festival posters. Pull a corner and the paper tears after your hand, with earlier years underneath.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/post-no-bills/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/post-no-bills.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/post-no-bills">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/couchette/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/couchette.jpg?v=1" alt="Couchette" width="100%"></a>
+<p><b>Couchette</b><br>Ночь в поезде из Цюриха в Триест. Запотевшее стекло можно протереть, а лампу включить.<br><br>A night on a train from Zürich to Trieste. Wipe the steamed window and switch on the reading lamp.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/couchette/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/couchette.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/couchette">Код</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/detune/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/detune.jpg?v=1" alt="DETUNE" width="100%"></a>
+<p><b>DETUNE</b><br>Синтезатор, на котором можно играть прямо на странице: крутятся ручки, нажимаются клавиши.<br><br>A synthesizer you can play right on the page: every knob turns and every key presses.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/detune/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/detune.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/detune">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/dormant/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/dormant.jpg?v=1" alt="Dormant" width="100%"></a>
+<p><b>Dormant</b><br>Банк семян. Согрейте семя рукой, и оно прорастёт на гербарном листе. Двенадцать растений.<br><br>A seed bank. Warm a seed with your hand and it grows on a herbarium sheet. Twelve plants.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/dormant/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/dormant.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/dormant">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/cone-10/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/cone-10.jpg?v=1" alt="Cone 10" width="100%"></a>
+<p><b>Cone 10</b><br>Гончарная мастерская: вытяните горшок на круге, отправьте в печь и посмотрите, что сделает огонь.<br><br>A pottery workshop: pull a pot on the wheel, send it to the kiln and see what the fire does.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/cone-10/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/cone-10.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/cone-10">Код</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/64k/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/64k.jpg?v=1" alt="64K" width="100%"></a>
+<p><b>64K</b><br>Одна страница весом до 64 КБ строит город из собственных байтов. Ваше имя станет в нём домом.<br><br>A single page of at most 64 KB builds a city from its own bytes. Your name becomes a house in it.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/64k/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/64k.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/64k">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/reticle/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/reticle.jpg?v=1" alt="Reticle" width="100%"></a>
+<p><b>Reticle</b><br>Одно непрерывное приближение: кремниевая пластина, чип, световод и решётка атомов.<br><br>One continuous zoom: a silicon wafer, a chip, a waveguide and the lattice of atoms.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/reticle/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/reticle.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/reticle">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/slow-fade/"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/slow-fade.jpg?v=1" alt="Slow Fade" width="100%"></a>
+<p><b>Slow Fade</b><br>Магазин джинсов: потрите ткань, и краска сойдёт, а след останется до следующего визита.<br><br>A denim shop: rub the cloth and the dye comes off, and the mark is still there on your next visit.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/slow-fade/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/slow-fade.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/slow-fade">Код</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://baburism-art-space.majorquail512.chatgpt.site/ru"><img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/posters/ru/baburism.jpg?v=1" alt="Baburism" width="100%"></a>
 <p><b>Baburism</b><br>Сайт художника, где картину можно приблизить до мазка.<br><br>An artist’s website where you can zoom in to a single brushstroke.</p>
 <p><a href="https://baburism-art-space.majorquail512.chatgpt.site/ru">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/baburism.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/baburism-site">Код</a></p>
